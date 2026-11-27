@@ -1,0 +1,192 @@
+{
+  "demo_sample_id": "p257_183",
+  "demo_input_snr_db": 0.18,
+  "table_1_standard_test_set": [
+    {
+      "filter_name": "Bypass (Noisy)",
+      "snr_db": 8.356315847858786,
+      "si_snr_db": 8.361333746835589,
+      "stoi": 0.9210395598362512,
+      "pesq": null,
+      "chunk_latency_ms": 0.0017090139830945351,
+      "rtf": 0.0008548193364519938
+    },
+    {
+      "filter_name": "Moving Average (M=16)",
+      "snr_db": 4.028729720541742,
+      "si_snr_db": 2.2600599612342194,
+      "stoi": 0.9074351300971021,
+      "pesq": null,
+      "chunk_latency_ms": 0.048222129868546695,
+      "rtf": 0.024119878166176938
+    },
+    {
+      "filter_name": "FIR Hamming (M=63)",
+      "snr_db": 6.390825173258781,
+      "si_snr_db": 6.023468594253063,
+      "stoi": 0.9119767516540257,
+      "pesq": null,
+      "chunk_latency_ms": 0.04913085878880756,
+      "rtf": 0.024574408708534213
+    },
+    {
+      "filter_name": "Causal 1D-CNN Filter (ONNX)",
+      "snr_db": 12.714274781942368,
+      "si_snr_db": 12.546857303380966,
+      "stoi": 0.9170582632203328,
+      "pesq": null,
+      "chunk_latency_ms": 0.11071805297169918,
+      "rtf": 0.055379261674121306
+    },
+    {
+      "filter_name": "Causal TCN Filter (ONNX)",
+      "snr_db": 14.774445474147797,
+      "si_snr_db": 14.629598432779312,
+      "stoi": 0.9144477610067767,
+      "pesq": null,
+      "chunk_latency_ms": 0.25619392066262797,
+      "rtf": 0.12814378315812078
+    }
+  ],
+  "table_2_stress_test_combined": [
+    {
+      "filter_name": "Bypass (Noisy)",
+      "snr_db": 2.4999987653190656,
+      "si_snr_db": 2.513880744202834,
+      "stoi": 0.817017249012123,
+      "pesq": null,
+      "chunk_latency_ms": 0.0016796410036146198,
+      "rtf": 0.0008401273894869801
+    },
+    {
+      "filter_name": "Moving Average (M=16)",
+      "snr_db": 1.8767175910994411,
+      "si_snr_db": -0.588497914839536,
+      "stoi": 0.8066778905880039,
+      "pesq": null,
+      "chunk_latency_ms": 0.048271428854581286,
+      "rtf": 0.024144534113618655
+    },
+    {
+      "filter_name": "FIR Hamming (M=63)",
+      "snr_db": 4.100260826945305,
+      "si_snr_db": 2.3163504034280775,
+      "stoi": 0.8045530234900606,
+      "pesq": null,
+      "chunk_latency_ms": 0.049107088798186274,
+      "rtf": 0.024562516769084226
+    },
+    {
+      "filter_name": "Causal 1D-CNN Filter (ONNX)",
+      "snr_db": 6.409787557274103,
+      "si_snr_db": 5.785526478569954,
+      "stoi": 0.8164552013825965,
+      "pesq": null,
+      "chunk_latency_ms": 0.10891237468758791,
+      "rtf": 0.054476086754372356
+    },
+    {
+      "filter_name": "Causal TCN Filter (ONNX)",
+      "snr_db": 8.358485436439514,
+      "si_snr_db": 7.674891664274037,
+      "stoi": 0.8162580812487897,
+      "pesq": null,
+      "chunk_latency_ms": 0.2490186630740497,
+      "rtf": 0.12455482980691761
+    }
+  ],
+  "table_2a_stress_test_0db": [
+    {
+      "filter_name": "Bypass (Noisy)",
+      "snr_db": -1.2295852570787248e-06,
+      "si_snr_db": 0.017531400171719724,
+      "stoi": 0.7869842650914074,
+      "pesq": null,
+      "chunk_latency_ms": 0.0016569560567977306,
+      "rtf": 0.000828780771305529
+    },
+    {
+      "filter_name": "Moving Average (M=16)",
+      "snr_db": 0.1698981996625662,
+      "si_snr_db": -2.609848803281784,
+      "stoi": 0.77715513258883,
+      "pesq": null,
+      "chunk_latency_ms": 0.050066866109103166,
+      "rtf": 0.025042580785724796
+    },
+    {
+      "filter_name": "FIR Hamming (M=63)",
+      "snr_db": 3.4120924055576323,
+      "si_snr_db": 1.2709296345710754,
+      "stoi": 0.7747224895560935,
+      "pesq": null,
+      "chunk_latency_ms": 0.04875300947002241,
+      "rtf": 0.024385412411068758
+    },
+    {
+      "filter_name": "Causal 1D-CNN Filter (ONNX)",
+      "snr_db": 4.514107294380665,
+      "si_snr_db": 3.774677420221269,
+      "stoi": 0.7864505639324284,
+      "pesq": null,
+      "chunk_latency_ms": 0.11028935293408333,
+      "rtf": 0.05516482746570234
+    },
+    {
+      "filter_name": "Causal TCN Filter (ONNX)",
+      "snr_db": 6.613027572631836,
+      "si_snr_db": 5.65604660846293,
+      "stoi": 0.7862655269590224,
+      "pesq": null,
+      "chunk_latency_ms": 0.24254411776353899,
+      "rtf": 0.1213163741856695
+    }
+  ],
+  "table_2b_stress_test_5db": [
+    {
+      "filter_name": "Bypass (Noisy)",
+      "snr_db": 4.999998760223389,
+      "si_snr_db": 5.010230088233948,
+      "stoi": 0.8470502329328387,
+      "pesq": null,
+      "chunk_latency_ms": 0.0017450647859175194,
+      "rtf": 0.0008728512342360753
+    },
+    {
+      "filter_name": "Moving Average (M=16)",
+      "snr_db": 3.583536982536316,
+      "si_snr_db": 1.4328529736027122,
+      "stoi": 0.8362006485871779,
+      "pesq": null,
+      "chunk_latency_ms": 0.04748304869836404,
+      "rtf": 0.023750199990350187
+    },
+    {
+      "filter_name": "FIR Hamming (M=63)",
+      "snr_db": 4.788429248332977,
+      "si_snr_db": 3.36177117228508,
+      "stoi": 0.834383557424028,
+      "pesq": null,
+      "chunk_latency_ms": 0.04842213020532732,
+      "rtf": 0.024219912323677803
+    },
+    {
+      "filter_name": "Causal 1D-CNN Filter (ONNX)",
+      "snr_db": 8.305467820167541,
+      "si_snr_db": 7.7963755369186405,
+      "stoi": 0.8464598388327648,
+      "pesq": null,
+      "chunk_latency_ms": 0.1097128026309855,
+      "rtf": 0.05487644697248557
+    },
+    {
+      "filter_name": "Causal TCN Filter (ONNX)",
+      "snr_db": 10.103943300247192,
+      "si_snr_db": 9.693736720085145,
+      "stoi": 0.846250635538557,
+      "pesq": null,
+      "chunk_latency_ms": 0.24321838174136076,
+      "rtf": 0.1216536293695412
+    }
+  ]
+}

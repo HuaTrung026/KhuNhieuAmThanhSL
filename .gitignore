@@ -1,0 +1,26 @@
+# Tài liệu nội bộ không push lên GitHub
+sys.md
+PROJECT_REPORT_DOC.md
+
+# Dữ liệu âm thanh lớn (chạy `python training/download_voicebank_demand.py` để tải lại)
+data/
+
+# File âm thanh chẩn đoán tạm thời
+results/diagnostics/
+
+# Python & môi trường ảo
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# IDE & Hệ điều hành
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
